@@ -58,7 +58,7 @@
 | 🏝️ [섬의 이야기](https://youtu.be/yTZH1Gy-Mn0) | ![Media Art](https://img.shields.io/badge/Media%20Art-E4405F?style=flat-square) | 2025.04 ~ 05 | 100% / 기획·제작 | After Effects, Resolume Arena |
 | 🌠 [LastNight](https://github.com/SeoSuHyeon1213/LastNight) | ![Game](https://img.shields.io/badge/Game-2E8B57?style=flat-square) | 2026.06 ~ 10 | 100% / 기획·제작 | Unity, Affinity |
 | 🏴‍☠️ [ISLAND SURVIVOR](https://youtu.be/SNWiZgGjCtA) | ![Game](https://img.shields.io/badge/Game-2E8B57?style=flat-square) | 2026.04 ~ 07 | 100% / 기획·제작 | Unity, Affinity |
-| ⚔️ [VR SWORD MASTER](https://youtu.be/yNn9oyLzkqE) | ![VR](https://img.shields.io/badge/VR-0467DF?style=flat-square) | 2026.05 ~ 06 | 100% / 기획·개발 | Unity, Claude Code |
+| ⚔️ [VR SWORD MASTER](https://youtu.be/24siFlQ1Ni0) | ![VR](https://img.shields.io/badge/VR-0467DF?style=flat-square) | 2026.05 ~ 06 | 100% / 기획·개발 | Unity, Claude Code |
 | 🚂 [STEAM JUMP](https://youtu.be/ZNgmrpRHqPk) | ![Game](https://img.shields.io/badge/Game-2E8B57?style=flat-square) | 2026.06 ~ 07 | 100% / 기획·제작 | Unity, Affinity |
 | 🧳 [마음 따라 여행](https://tossminiapp.com/s/NGDrqIzx) | ![App](https://img.shields.io/badge/Apps%20in%20Toss-0064FF?style=flat-square) | 2026.10 | 100% / 기획·제작 | Codex |
 
